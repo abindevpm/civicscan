@@ -1,3 +1,3 @@
- let name = "keerthana"
+ print  = "keetrnama"
 
-  console.log(name)
+ 
